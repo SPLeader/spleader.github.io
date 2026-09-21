@@ -256,7 +256,7 @@ toc: false
 
   
     <div class="sidebar-item">
-      <h3>NIH T32 Predoctoral Training Grant</h3>
+      <h3>NIH T32 Pre-Doctoral Training Grant</h3>
       <p>National Institute on Aging (NIA/NIH)</p>
       <span class="date">2026</span>
     </div>
@@ -297,7 +297,7 @@ toc: false
     <h2 class="main-section-title">Experience</h2>
 
     <div class="experience-item">
-      <span class="job-title">Predoctoral Research Fellow</span>
+      <span class="job-title">Pre-Doctoral Research Fellow</span>
       <span class="job-date">October 2026 - present</span>
     </div>
     <span class="job-company">UC Irvine</span>
